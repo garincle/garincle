@@ -35,8 +35,10 @@ I work on **comparative neuroimaging**: putting the brains of many species (rode
 
 ### Selected work
 
-- Zhu, Garin *et al.* Longitudinal measures of monkey brain structure and activity through adolescence predict cognitive maturation. *Nature Neuroscience* (2025). [doi:10.1038/s41593-025-02076-0](https://doi.org/10.1038/s41593-025-02076-0)
+- Fournier, Ben Hamed, **Garin**. Toward an evolutionary and syndromic psychiatry: dogs as a comparative model for the neuroscience of psychopathology. *Neuroscience & Biobehavioral Reviews* (2026). [doi:10.1016/j.neubiorev.2026.106960](https://doi.org/10.1016/j.neubiorev.2026.106960)
+- Zhu, **Garin** *et al.* Longitudinal measures of monkey brain structure and activity through adolescence predict cognitive maturation. *Nature Neuroscience* (2025). [doi:10.1038/s41593-025-02076-0](https://doi.org/10.1038/s41593-025-02076-0)
 - Grandjean *et al.* A consensus protocol for functional connectivity analysis in the rat brain. *Nature Neuroscience* (2023). [doi:10.1038/s41593-023-01286-8](https://doi.org/10.1038/s41593-023-01286-8)
-- Fournier, Ben Hamed, Garin. Toward an evolutionary and syndromic psychiatry: dogs as a comparative model for the neuroscience of psychopathology. *Neuroscience & Biobehavioral Reviews* (2026). [doi:10.1016/j.neubiorev.2026.106960](https://doi.org/10.1016/j.neubiorev.2026.106960)
+- **C. M. Garin**, M. Garin, Silenzi, Jaffe, Constantinidis. Multilevel atlas comparisons reveal divergent evolution of the primate brain. *PNAS* 119 (2022). [doi:10.1073/pnas.2202491119](https://doi.org/10.1073/pnas.2202491119)
+- **Garin** *et al.* An evolutionary gap in primate default mode network organization. *Cell Reports* 39, 110669 (2022). [doi:10.1016/j.celrep.2022.110669](https://doi.org/10.1016/j.celrep.2022.110669)
 
 Full list on [ORCID](https://orcid.org/0000-0003-0712-7330).
