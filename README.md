@@ -41,4 +41,16 @@ I work on **comparative neuroimaging**: putting the brains of many species (rode
 - **C. M. Garin**, M. Garin, Silenzi, Jaffe, Constantinidis. Multilevel atlas comparisons reveal divergent evolution of the primate brain. *PNAS* 119 (2022). [doi:10.1073/pnas.2202491119](https://doi.org/10.1073/pnas.2202491119)
 - **Garin** *et al.* An evolutionary gap in primate default mode network organization. *Cell Reports* 39, 110669 (2022). [doi:10.1016/j.celrep.2022.110669](https://doi.org/10.1016/j.celrep.2022.110669)
 
+### Open data, atlases & code
+
+| Resource | What | DOI |
+|---|---|---|
+| Primate & mammal atlases | Multilevel anatomical atlases of 20 mammals + atlas-editing script (PNAS 2022) | [10.5281/zenodo.8349978](https://doi.org/10.5281/zenodo.8349978) |
+| Primate DMN atlases | Functional atlases of 4 primate species + analysis scripts (Cell Reports 2022) | [10.5281/zenodo.8403765](https://doi.org/10.5281/zenodo.8403765) |
+| Mouse lemur template | MRI brain template and anatomical atlas of *Microcebus murinus* | [10.5281/zenodo.8403785](https://doi.org/10.5281/zenodo.8403785) |
+| Mouse lemur functional atlas | Functional organisation of the mouse lemur brain, comparison with humans | [10.5281/zenodo.8403794](https://doi.org/10.5281/zenodo.8403794) |
+| Macaque adolescence | Longitudinal BIDS dataset (8 macaques, 11 sessions) + code (Nature Neuroscience 2025) | [10.5281/zenodo.14832030](https://doi.org/10.5281/zenodo.14832030) |
+
+Co-developed open-source tools: [Sammba-MRI](https://github.com/sammba-mri/sammba-mri), small-mammal MRI processing in Python ([Front. Neuroinform. 2020](https://doi.org/10.3389/fninf.2020.00024)) · [SAMRI](https://github.com/IBT-FMI/SAMRI), Bruker-to-BIDS conversion and small-animal fMRI workflows ([Front. Neuroinform. 2020](https://doi.org/10.3389/fninf.2020.00005)). Contributor to the [MultiRat](https://github.com/grandjeanlab/MultiRat) consortium dataset ([10.5281/zenodo.7614670](https://doi.org/10.5281/zenodo.7614670)).
+
 Full list on [ORCID](https://orcid.org/0000-0003-0712-7330).
